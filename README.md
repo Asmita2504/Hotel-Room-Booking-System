@@ -1,0 +1,1 @@
+Hotel Room Booking System built with Spring Boot and React.js. Users can register, browse available rooms, and book them based on selected dates. Includes role-based login, real-time availability check, and secure booking with MySQL and authentication.
